@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | MIRAI Constructions &mdash; Gilbert, AZ</title>
+  <meta name="description" content="Construction tips, home improvement guides, and industry insights from MIRAI Constructions in Gilbert, AZ. Expert advice for homeowners and developers.">
+  <meta name="keywords" content="construction blog Gilbert AZ, home improvement tips Arizona, renovation guide Phoenix, contractor advice East Valley">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Blog | MIRAI Constructions &mdash; Gilbert, AZ">
+  <meta property="og:description" content="Construction tips, guides &amp; industry insights from a licensed general contractor in Gilbert, AZ.">
+  <meta property="og:image" content="assets/images/hero/home-hero.jpg">
+  <meta property="og:url" content="https://miraiconstructions.com/blog.html">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/mirai-logo.svg">
+  <link rel="apple-touch-icon" href="assets/images/logo/mirai-logo.svg">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/pages/blog.css">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="MIRAI Constructions Home">
+        <img src="assets/images/logo/mirai-logo.svg" alt="MIRAI Constructions Logo" width="48" height="48">
+        <div class="header__logo-text">MIRAI <span>Constructions</span></div>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <div class="nav__dropdown">
+          <a href="services.html" class="nav__link nav__dropdown-toggle">
+            Services
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          </a>
+          <div class="nav__dropdown-menu">
+            <a href="services/residential.html" class="nav__dropdown-link">Residential</a>
+            <a href="services/commercial.html" class="nav__dropdown-link">Commercial</a>
+            <a href="services/multifamily.html" class="nav__dropdown-link">Multifamily</a>
+            <a href="services/adu.html" class="nav__dropdown-link">ADU Construction</a>
+            <a href="services/design-build.html" class="nav__dropdown-link">Design-Build</a>
+          </div>
+        </div>
+        <a href="projects.html" class="nav__link">Projects</a>
+        <a href="blog.html" class="nav__link nav__link--active">Blog</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="contact.html" class="btn btn--primary btn--sm nav__cta">Free Estimate</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html" class="mobile-menu__link">Home</a>
+    <a href="about.html" class="mobile-menu__link">About</a>
+    <div class="mobile-menu__dropdown">
+      <button class="mobile-menu__link mobile-menu__dropdown-toggle" type="button" aria-expanded="false">
+        Services
+        <svg viewBox="0 0 20 20" fill="currentColor" width="20" height="20"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+      </button>
+      <div class="mobile-menu__dropdown-menu">
+        <a href="services.html" class="mobile-menu__link mobile-menu__sub-link">All Services</a>
+        <a href="services/residential.html" class="mobile-menu__link mobile-menu__sub-link">Residential</a>
+        <a href="services/commercial.html" class="mobile-menu__link mobile-menu__sub-link">Commercial</a>
+        <a href="services/multifamily.html" class="mobile-menu__link mobile-menu__sub-link">Multifamily</a>
+        <a href="services/adu.html" class="mobile-menu__link mobile-menu__sub-link">ADU</a>
+        <a href="services/design-build.html" class="mobile-menu__link mobile-menu__sub-link">Design-Build</a>
+      </div>
+    </div>
+    <a href="projects.html" class="mobile-menu__link">Projects</a>
+    <a href="blog.html" class="mobile-menu__link">Blog</a>
+    <a href="contact.html" class="mobile-menu__link">Contact</a>
+    <a href="contact.html" class="btn btn--primary btn--lg mobile-menu__cta">Free Estimate</a>
+    <div class="mobile-menu__contact">
+      <p>Call us directly</p>
+      <a href="tel:+14809077696">(480) 907-7696</a>
+    </div>
+  </div>
+
+  <!-- ========== MAIN ========== -->
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="blog-hero">
+      <div class="container">
+        <h1 class="blog-hero__title" data-animate="fade-up">Blog &amp; Insights</h1>
+        <p class="blog-hero__subtitle" data-animate="fade-up">Construction tips, renovation guides, and industry insights from the MIRAI Constructions team.</p>
+      </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Featured Post -->
+        <article class="blog-featured" data-animate="fade-up">
+          <div class="blog-featured__image">
+            <img src="558170128_780506664617645_8620242890524204610_n.jpg" alt="Complete guide to home renovation in Arizona" width="800" height="500" loading="lazy">
+          </div>
+          <div class="blog-featured__body">
+            <div class="blog-featured__meta">
+              <span class="blog-featured__category">Renovation</span>
+              <span class="blog-featured__date">February 10, 2026</span>
+            </div>
+            <h2 class="blog-featured__title">The Complete Guide to Home Renovation in Arizona</h2>
+            <p class="blog-featured__excerpt">Planning a renovation in the East Valley? From permits and timelines to budgeting and contractor selection, here is everything you need to know before you start your next home improvement project.</p>
+            <a href="blog/home-renovation-guide-arizona.html" class="btn btn--primary">Read Article</a>
+          </div>
+        </article>
+
+        <!-- Blog Grid -->
+        <div class="blog-grid">
+
+          <!-- Post 2 -->
+          <article class="blog-card" data-animate="fade-up">
+            <div class="blog-card__image">
+              <img src="559015709_780506711284307_7334992230281448274_n.jpg" alt="Kitchen remodel trends for 2026" width="600" height="375" loading="lazy">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__category">Design</span>
+                <span class="blog-card__date">January 28, 2026</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog/kitchen-remodel-trends-2026.html">Top Kitchen Remodel Trends for 2026</a></h3>
+              <p class="blog-card__excerpt">From warm-toned cabinetry to integrated smart appliances, discover the kitchen design trends that are defining Arizona homes this year.</p>
+              <a href="blog/kitchen-remodel-trends-2026.html" class="blog-card__link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="blog-card" data-animate="fade-up">
+            <div class="blog-card__image">
+              <img src="557716021_780506837950961_6991711041600182032_n.jpg" alt="What is an ADU and should you build one" width="600" height="375" loading="lazy">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__category">ADU</span>
+                <span class="blog-card__date">January 15, 2026</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog/what-is-an-adu-gilbert-arizona.html">What Is an ADU? And Should You Build One in Gilbert?</a></h3>
+              <p class="blog-card__excerpt">Accessory dwelling units are booming in Arizona. Learn what they are, how much they cost, and whether your property qualifies for one.</p>
+              <a href="blog/what-is-an-adu-gilbert-arizona.html" class="blog-card__link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Post 4 -->
+          <article class="blog-card" data-animate="fade-up">
+            <div class="blog-card__image">
+              <img src="497480033_667255582609421_8174317968590457120_n.jpg" alt="How to choose a general contractor" width="600" height="375" loading="lazy">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__category">Tips</span>
+                <span class="blog-card__date">December 20, 2025</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog/how-to-choose-general-contractor-arizona.html">How to Choose a General Contractor in Arizona</a></h3>
+              <p class="blog-card__excerpt">Hiring the right contractor can make or break your project. Here are the questions to ask, red flags to avoid, and what to look for in a licensed GC.</p>
+              <a href="blog/how-to-choose-general-contractor-arizona.html" class="blog-card__link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Post 5 -->
+          <article class="blog-card" data-animate="fade-up">
+            <div class="blog-card__image">
+              <img src="519400303_718282797506699_506257135967410754_n.jpg" alt="Multifamily construction investing" width="600" height="375" loading="lazy">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__category">Investment</span>
+                <span class="blog-card__date">December 5, 2025</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog/multifamily-construction-east-valley.html">Why Multifamily Construction Is Booming in the East Valley</a></h3>
+              <p class="blog-card__excerpt">Arizona's population growth is driving demand for multifamily housing. Learn why developers are betting big on the East Valley market.</p>
+              <a href="blog/multifamily-construction-east-valley.html" class="blog-card__link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Post 6 -->
+          <article class="blog-card" data-animate="fade-up">
+            <div class="blog-card__image">
+              <img src="570066458_791432726858372_1972085754406254919_n.jpg" alt="Design-build vs traditional construction" width="600" height="375" loading="lazy">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__category">Industry</span>
+                <span class="blog-card__date">November 18, 2025</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog/design-build-vs-traditional-construction.html">Design-Build vs. Traditional Construction: Which Is Right for You?</a></h3>
+              <p class="blog-card__excerpt">Understand the key differences between design-build and design-bid-build so you can choose the delivery method that fits your project.</p>
+              <a href="blog/design-build-vs-traditional-construction.html" class="blog-card__link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Post 7 -->
+          <article class="blog-card" data-animate="fade-up">
+            <div class="blog-card__image">
+              <img src="506206888_687556427246003_8101940522199925045_n.jpg" alt="Budgeting for your renovation" width="600" height="375" loading="lazy">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="blog-card__category">Budgeting</span>
+                <span class="blog-card__date">November 2, 2025</span>
+              </div>
+              <h3 class="blog-card__title"><a href="blog/budgeting-mistakes-homeowners-renovations.html">5 Budgeting Mistakes Homeowners Make During Renovations</a></h3>
+              <p class="blog-card__excerpt">Avoid the most common budgeting pitfalls that derail home renovation projects. From contingency funds to scope creep, here is how to stay on track.</p>
+              <a href="blog/budgeting-mistakes-homeowners-renovations.html" class="blog-card__link">Read More &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section bg-cover bg-fixed overlay" style="background-image: url('519400303_718282797506699_506257135967410754_n.jpg');">
+      <div class="container cta-banner">
+        <h2 class="cta-banner__title" data-animate="fade-up">Have a Project in Mind?</h2>
+        <p class="cta-banner__text" data-animate="fade-up">Get a free, no-obligation estimate. Our team is ready to bring your vision to life.</p>
+        <div class="cta-banner__buttons" data-animate="fade-up">
+          <a href="contact.html" class="btn btn--primary btn--lg">Get a Free Estimate</a>
+          <a href="contact.html" class="btn btn--outline btn--lg">Contact Us</a>
+        </div>
+        <div class="cta-banner__phone" data-animate="fade-up">
+          <span>Or call us directly:</span>
+          <a href="tel:+14809077696">(480) 907-7696</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">
+            <img src="assets/images/logo/mirai-logo.svg" alt="MIRAI Constructions" width="40" height="40">
+            <div class="footer__logo-text">MIRAI <span>Constructions</span></div>
+          </a>
+          <p>Licensed, bonded &amp; insured general contractor proudly serving Gilbert, AZ and the greater Phoenix East Valley since 2019.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/MIRAIConstructionsLLC" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/miraiconstructions" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </a>
+            <a href="https://www.google.com/maps?cid=XXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="Google Business">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services/residential.html">Residential</a>
+            <a href="services/commercial.html">Commercial</a>
+            <a href="services/multifamily.html">Multifamily</a>
+            <a href="services/adu.html">ADU Construction</a>
+            <a href="services/design-build.html">Design-Build</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:+14809077696">(480) 907-7696</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@miraiconstructions.com">info@miraiconstructions.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Gilbert, AZ 85233</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>ROC #353530</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 MIRAI Constructions LLC. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

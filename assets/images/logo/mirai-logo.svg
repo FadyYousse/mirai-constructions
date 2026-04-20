@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E4C373"/>
+      <stop offset="100%" stop-color="#D4A843"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="160" height="160" rx="20" fill="#1B2A4A"/>
+
+  <!-- Left building -->
+  <path d="M28,125 L28,62 L50,45 L50,125 Z" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Center tower (tallest) -->
+  <rect x="56" y="25" width="40" height="100" rx="2" fill="#FFFFFF"/>
+  <polygon points="66,25 76,12 86,25" fill="#FFFFFF"/>
+
+  <!-- Center tower windows -->
+  <rect x="63" y="33" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="72" y="33" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="81" y="33" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="63" y="44" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="72" y="44" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="81" y="44" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="63" y="55" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="72" y="55" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="81" y="55" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="63" y="66" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="72" y="66" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="81" y="66" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="63" y="77" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="72" y="77" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="81" y="77" width="4" height="6" rx="1" fill="#1B2A4A" opacity="0.4"/>
+
+  <!-- Center entrance -->
+  <rect x="69" y="105" width="14" height="20" rx="2" fill="#1B2A4A" opacity="0.3"/>
+
+  <!-- Right building -->
+  <rect x="102" y="52" width="34" height="73" rx="2" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Right windows -->
+  <rect x="108" y="59" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="117" y="59" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="126" y="59" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="108" y="69" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="117" y="69" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="126" y="69" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="108" y="79" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="117" y="79" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="126" y="79" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="108" y="89" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="117" y="89" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+  <rect x="126" y="89" width="4" height="5" rx="1" fill="#1B2A4A" opacity="0.4"/>
+
+  <!-- Gold accent bars -->
+  <rect x="30" y="100" width="4" height="25" rx="1" fill="url(#g)"/>
+  <rect x="38" y="105" width="4" height="20" rx="1" fill="url(#g)"/>
+  <rect x="130" y="95" width="4" height="30" rx="1" fill="url(#g)"/>
+
+  <!-- Gold ground line -->
+  <rect x="20" y="127" width="120" height="4" rx="2" fill="url(#g)"/>
+
+  <!-- Gold dot -->
+  <circle cx="62" cy="6" r="4" fill="url(#g)"/>
+
+  <!-- MIRAI text -->
+  <text x="80" y="150" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#FFFFFF">MIRAI</text>
+</svg>
